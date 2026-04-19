@@ -1,2 +1,3 @@
 Inital code
 Feature A
+Feature B
